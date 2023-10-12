@@ -8,7 +8,7 @@ A Belagavi based Multiplex needs a Vending Machine to reduce labor costs, minimi
 |03| It should be user-friendly or not?| yes|yes|-|-|
 |04| Do you need any indication for work in process?|yes|-|-|yes|
 |05| What should be the size of the machine?|2ft X 2ft X 2ft|-|yes|-|
-|06| At a time how many products should be loaded?|One at a time|-|yes|-|
+|06| At a time how many products should be loaded?|many at a time|-|yes|-|
 |07| What should be the budget of the machine ?|It should cost maximum 3000/-|-|yes|-|
 |08| Machine should be portable or fixed?|The machine should be portable|yes|-|-|
 |09| Should the machine be automatic or semi-automatic?|The machine should be fully automatic| yes|-|-|
@@ -20,8 +20,7 @@ A Belagavi based Multiplex needs a Vending Machine to reduce labor costs, minimi
 |-----|-------------------------|-------------|
 |01| Weight of machine| It should be easy to carry and transportable|
 |02| Number of operations| The machine should work fine for at least 20-25 attempts|
-|03| No. of load and unload to be done| one unit per time|
-|04| Materials to be used| Acrylic|
+|03| No. of load and unload to be done| many unit per time|
 ## 1.3 Identifying client's objectives
 Step 1: Prepare a list of design objective
 |Sl. No| Objectives|
