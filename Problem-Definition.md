@@ -10,10 +10,10 @@ A Belagavi based Multiplex needs a Vending Machine to reduce labor costs, minimi
 |05| What should be the size of the machine?|2ft X 2ft X 2ft|-|yes|-|
 |06| At a time how many products should be loaded?|One at a time|-|yes|-|
 |07| What should be the budget of the machine ?|It should cost maximum 3000/-|-|yes|-|
-|09| Machine should be portable or fixed?|The machine should be portable|yes|-|-|
-|10| Should the machine be automatic or semi-automatic?|The machine should be fully automatic| yes|-|-|
-|11| What other features are expected?|It must be clean and hygienic, It should have a indicator to signal process completion, It must help in reducing labour dependency.|yes|-|-|
-|12| For what purpose do you require these machines?| for production of chocolates in industries|yes|-|-|
+|08| Machine should be portable or fixed?|The machine should be portable|yes|-|-|
+|09| Should the machine be automatic or semi-automatic?|The machine should be fully automatic| yes|-|-|
+|10| What other features are expected?|It must be clean and hygienic, It should have a indicator to signal process completion, It must help in reducing labour dependency.|yes|-|-|
+|11| For what purpose do you require these machines?| for production of chocolates in industries|yes|-|-|
 
 ## 1.2 Basic Survey and Requirement's
 |Sl.No| Observation from surveys| Requirements|
