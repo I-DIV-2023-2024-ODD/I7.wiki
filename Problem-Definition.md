@@ -30,7 +30,7 @@ Step 1: Prepare a list of design objective
 |03|Machine should be user-friendly|
 |04| It should be clean and hygienic|
 ### Problem definition version 1.1:-
-An Industrialist need a automatic loading and unloading machine, which should be portable and user friendly with easy placing of product in any direction.
+An multiplex needs a semi-automatic vending machine, which should be portable and user friendly with easy placing of product in any direction.
 ## 1.4 Identify Constraints
 Step 1:Prepare a list of design constraints
 |Sl. No| Constraints|
@@ -40,7 +40,7 @@ Step 1:Prepare a list of design constraints
 |03| Dimensions 2 cubic feet|
 |04| Cost of the machine should be Rs.3000|
 ### Problem definition version 1.2:-
-Design a automatic loading and unloading machine which is able to do accurate loading and unloading process ,which is portable and user-friendly. Machine must not exceed volume of 2 cubic feet ,budget to build should cost maximum of Rs.3000.
+Design a semi-automatic vending machine which is able to do accurate loading and unloading process ,which is portable and user-friendly. Machine must not exceed volume of 2 cubic feet ,budget to build should cost maximum of Rs.3000.
 ## 1.5 Establish functions
 |Sl. No| Functions|
 |-----|----------|
@@ -48,5 +48,5 @@ Design a automatic loading and unloading machine which is able to do accurate lo
 |02|Should have obstacle detection system|
 |03|Indication of work in progress|
 ### Problem definition version 1.3:-
-Design a automatic loading and unloading machine which is able of accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .Machine must not exceed volume of 2 cubic feet, budget to build single machine should be Rs.3000.
+Design a semi-automatic vending machine which is able of accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .
 
