@@ -1,0 +1,24 @@
+##Pugh Chart
+###Assigning Weights to the Objects.
+|Design Objectives | Weights Assigned|
+|-----------------|----------------|
+|Safety|  5 |
+|Ease of use| 8 |
+|portability| 7 |
+|Use of standard parts| 7 |
+|cost| 9 |
+|Design objectives| Weights |Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|--------|--------|--------|--------|
+|Safety|5|Datum|-|+|-|
+|Ease of Use|8|Datum|++|+|+|
+|Portability|7|Datum|0|0|0|
+|Use of standard parts|7|Datum|++|-|+|
+|Cost|9|Datum|-|++|+|
+|Score(+)||0|34|27|22|
+|Score(-)||0|13|8|8|
+|Total||0|21|19|14|
+## Justification for the scores given
+### Design 1
+|Design no.|Objective|Score Allocated|Justification for the score|
+|----------|---------|---------------|---------------------------|
+ 
