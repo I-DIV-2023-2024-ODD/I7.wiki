@@ -22,6 +22,21 @@
 |Total||0|21|19|14|
 ## Justification for the scores given
 ### Design 1
-|Design no.|Objective|Score Allocated|Justification for the score|
+|Design no.| Objective |Score Allocated |Justification for the score|
 |----------|---------|---------------|---------------------------|
+|01|Power consumption|0|Datum|
+|02|Ease of use|0|Datum|
+|03|Portability|0|Datum|
+|04|Maintenance|0|Datum|
+|05|Cost|0|Datum|
+### Design 2
+|Design no.| Objective |Score Allocated |Justification for the score|
+|----------|---------|---------------|---------------------------|
+|01|Power consumption|||
+|02|Ease of use|||
+|03|Portability|||
+|04|Maintenance|||
+|05|Cost||| 
+
+
  
