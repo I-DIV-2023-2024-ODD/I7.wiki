@@ -7,6 +7,9 @@
 |portability| 7 |
 |Use of standard parts| 7 |
 |cost| 9 |
+
+
+
 |Design objectives| Weights |Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|5|Datum|-|+|-|
