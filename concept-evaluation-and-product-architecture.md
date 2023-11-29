@@ -32,11 +32,11 @@
 ### Design 2
 |Design no.| Objective |Score Allocated |Justification for the score|
 |----------|---------|---------------|---------------------------|
-|01|Power consumption|||
-|02|Ease of use|||
-|03|Portability|||
-|04|Maintenance|||
-|05|Cost||| 
+|01|Power consumption|5|consume more power|
+|02|Ease of use|8|it is|
+|03|Portability|0|it is similar to design 1|
+|04|Maintenance|7||
+|05|Cost|9|buget is high than design 1| 
 
 
  
