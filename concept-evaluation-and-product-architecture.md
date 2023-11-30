@@ -33,10 +33,28 @@
 |Design no.| Objective |Score Allocated |Justification for the score|
 |----------|---------|---------------|---------------------------|
 |01|Power consumption|5|consume more power|
-|02|Ease of use|8|it is|
+|02|Ease of use|8|it is tougher than the design 1|
 |03|Portability|0|it is similar to design 1|
-|04|Maintenance|7||
-|05|Cost|9|buget is high than design 1| 
+|04|Maintenance|7|High maintenance annually |
+|05|Cost|9|buget is high than design 1|
+### Design 3
+|Design no.|Objective|Score Allocated|Justification for the score|
+|----------|---------|---------------|---------------------------|
+|01|Power consumption|6|consume more Electricity |
+|02|Ease of use|5|it is complicated to use|
+|03|Portability|0|it is similar to design 1|
+|04|Maintenance|7|low maintenance|
+|05|Cost|3|buget is high than design 1|
+### Design 4
+|Design no.|Objective|Score Allocated|Justification for the score|
+|----------|---------|---------------|---------------------------|
+|01|Power consumption|9|Consumes suitable power supply.|
+|02|Ease of use|8|It has switch buttons therefore easily used.|
+|03|Portability|0|it is similar to design 1|
+|04|Maintenance|7|Low maintenance due to less electronic devices.|
+|05|Cost|9|buget is high than design 1|
+
+ 
 
 
  
