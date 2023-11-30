@@ -73,6 +73,14 @@ The Sub-systems which are identified from the Function Clustering Chart are as f
 |Material |Yes |--|--| 
 
 
+|Object Dispensing| Object Handling |Storage Unit |Indication|
+|-----------|-----------|-----------|------------|
+|Spatial |Yes |-- |--|
+|Data |--|--|Yes|
+|Material |-- |Yes |--|
+
+
+
 
 
 
