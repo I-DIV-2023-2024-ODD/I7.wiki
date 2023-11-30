@@ -1,5 +1,7 @@
 ### To Calculate Torque
+
 1.Horizontal
+
 To find torque
 T=F X r
 2.To find Force
