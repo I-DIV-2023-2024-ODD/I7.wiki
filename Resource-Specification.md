@@ -110,24 +110,40 @@ RPM of motor should be
 
 
 ### Power Adapter Calculation:-
+
 Dc Geared motor load current = 500mA
+
 we required 4Dc motors
+
    4 x 500mA = 2000mA
+
 There are many other sensors LED and AURDINO board which will consume some more amount of current so consider
+
 a factor of safety (f o s) 1.2
+
 (F o s) is 1.2
+
 Here After considering f o s
+
  2000mA x 1.2 =2400mA
+
 The adapter which we select should be more than the above calculated value
+
 
 Power Calculation:-
 |Components| Quantity| Current| Total Current|
 |----------|---------|--------|--------------|
 |AURDINO  Mega 2560|1|400mA|400mA x 1.2 =0.4A|
 | RPM-DC motor|     4     | 500mA  |   2000 x 1.2 =2.4A|
+
   Total current =0.4 + 2.4
+
                 =2.8A
+
 Total Current =2.8A
+
 Power=v1
+
      =12v x 2.8A
+
      =33.6W
