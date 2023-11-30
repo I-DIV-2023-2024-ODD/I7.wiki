@@ -46,13 +46,23 @@
 |04|Maintenance|7|low maintenance|
 |05|Cost|3|buget is high than design 1|
 ### Design 4
-|Design no.|Objective|Score Allocated|Justification for the score|
+|Design no.| Objective |Score Allocated |Justification for the score|
 |----------|---------|---------------|---------------------------|
 |01|Power consumption|9|Consumes suitable power supply.|
 |02|Ease of use|8|It has switch buttons therefore easily used.|
 |03|Portability|0|it is similar to design 1|
 |04|Maintenance|7|Low maintenance due to less electronic devices.|
 |05|Cost|9|buget is high than design 1|
+## Product Architecture
+### Subsystems
+The Sub-systems which are identified from the Function Clustering Chart are as follow
+1. object handling unit
+
+2.object dispensing
+
+3.storage unit
+
+4.interface unit
 
  
 
