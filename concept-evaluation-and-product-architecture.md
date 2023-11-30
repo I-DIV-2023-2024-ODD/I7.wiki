@@ -56,6 +56,7 @@
 ## Product Architecture
 ### Subsystems
 The Sub-systems which are identified from the Function Clustering Chart are as follow
+
 1.object handling unit
 
 2.object dispensing
