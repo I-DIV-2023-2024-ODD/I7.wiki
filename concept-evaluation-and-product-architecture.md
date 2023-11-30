@@ -67,7 +67,7 @@ The Sub-systems which are identified from the Function Clustering Chart are as f
 
 ### Interaction Details
 |Object Handling| Object dispensing |Storage Unit |Indication|
-|-----------|-----------|-----------|------------|-----------|
+|-----------|-----------|-----------|------------|
 |Spatial |YES|-- |-- |
 |Data | -- |-- |YES|
 |Material |Yes |--|--| 
